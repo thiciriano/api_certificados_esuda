@@ -124,10 +124,10 @@ R1–R10 documentadas na 1AV e revisadas + R11–R16 novas da 2AV (certificado t
 
 ## Demonstração rápida (seed + Swagger Authorize)
 
-O [`seed.py`](seed.py) cria/atualiza usuários, categoria, evento, inscrição e certificado de forma idempotente — pode rodar quantas vezes quiser antes da apresentação:
+O [`seed.py`](seed.py) cria/atualiza usuários, categoria, evento, inscrição e certificado de forma idempotente — pode ser executado antes de uma demonstração:
 
 ```bash
-# API publicada (ambiente temporário de apresentação)
+# API publicada
 BASE_URL=https://api-certificados-esuda.onrender.com/api/v1 python seed.py
 
 # Local (com a API rodando em localhost:8000)
@@ -151,7 +151,6 @@ Para autorizar no Swagger: abra **[ /docs ](https://api-certificados-esuda.onren
 - Swagger/OpenAPI final, com esquemas de erro e autenticação: [`docs/evidencias/swagger-3av.txt`](docs/evidencias/swagger-3av.txt).
 - Matriz de permissões com os endpoints protegidos: [`app/matriz_permissoes.md`](app/matriz_permissoes.md).
 - Relatórios: [evolução 1AV → 2AV](docs/relatorio_evolucao_2av.md), [terceira entrega](docs/relatorio_terceira_entrega.md) e [entrega final](docs/relatorio_final.md).
-- Apresentação/defesa: [roteiro Markdown](docs/apresentacao_final.md), [PPTX](docs/apresentacao/apresentacao_final.pptx) e [PDF](docs/apresentacao/apresentacao_final.pdf).
 - Repositório: <https://github.com/thiciriano/api_certificados_esuda> · [PR #1](https://github.com/thiciriano/api_certificados_esuda/pull/1) (3ª entrega) e [PR #2](https://github.com/thiciriano/api_certificados_esuda/pull/2) (entrega final) · tags `v1.0.0` (2AV), `v1.1.0` (3AV) e `v2.0.0` (entrega final).
 
 ## Integrantes e responsabilidades
